@@ -90,8 +90,8 @@ services:
     build:
       context: ./backup
       args:
-        BORGMATIC_VERSION: 2.1.10
-        RCLONE_VERSION: v1.75.2
+        BORGMATIC_VERSION: 2.2.0
+        RCLONE_VERSION: v1.76.0
     volumes:
       - nextcloud:/mnt/source:ro
       - vaultwarden:/mnt/vaultwarden:ro
